@@ -1,0 +1,15 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+
+# UI
+streamlit>=1.36
+plotly>=5.22
+
+# Live curve data (synthetic data works without it)
+pandas-datareader>=0.10   # FRED Treasury yields, no API key required
+
+# Optional LLM scenario backend (the app runs without these — heuristic fallback)
+anthropic>=0.40           # FOMC -> curve shift via Claude when ANTHROPIC_API_KEY is set
+pydantic>=2.0             # schema-validated LLM output
